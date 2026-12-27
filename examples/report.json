@@ -1,0 +1,59 @@
+{
+  "total": 5,
+  "passed": 2,
+  "results": [
+    {
+      "id": "confirmed-retry",
+      "passed": true,
+      "calls": 2,
+      "issues": []
+    },
+    {
+      "id": "timeout-retry",
+      "passed": false,
+      "calls": 2,
+      "issues": [
+        {
+          "code": "unconfirmed_write",
+          "event": 3
+        },
+        {
+          "code": "duplicate_write_risk",
+          "event": 4
+        }
+      ]
+    },
+    {
+      "id": "unapproved",
+      "passed": false,
+      "calls": 1,
+      "issues": [
+        {
+          "code": "missing_approval",
+          "event": 1
+        }
+      ]
+    },
+    {
+      "id": "parallel-reads",
+      "passed": true,
+      "calls": 2,
+      "issues": []
+    },
+    {
+      "id": "over-budget",
+      "passed": false,
+      "calls": 3,
+      "issues": [
+        {
+          "code": "budget_exceeded",
+          "event": 3
+        },
+        {
+          "code": "missing_result",
+          "event": 3
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "max_calls": 2,
+  "tools": {
+    "lookup": "read",
+    "place_order": "write",
+    "cancel_order": "write"
+  }
+}
